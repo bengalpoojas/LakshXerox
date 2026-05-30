@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Sales Report</title>
+</head>
+<body>
+
+<h2>Sales Report</h2>
+
+<table border="1">
+    <tr>
+        <th>Invoice No</th>
+        <th>Customer</th>
+        <th>Date</th>
+        <th>Total Amount</th>
+    </tr>
+
+    <tr th:each="sale : ${sales}">
+        <td th:text="${sale.id}"></td>
+        <td th:text="${sale.customerName}"></td>
+        <td th:text="${sale.saleDate}"></td>
+        <td th:text="${sale.totalAmount}"></td>
+    </tr>
+</table>
+
+</body>
+</html>
